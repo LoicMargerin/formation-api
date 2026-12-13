@@ -40,3 +40,6 @@ CREATE TABLE enib.devises (
 
 CREATE UNIQUE INDEX devises_pk ON enib.devises USING btree (code);
 
+\COPY enib.soldes(id,montant,devise) FROM '/csv/soldes.csv' DELIMITER ';';
+\COPY enib.devises(code,libelle) FROM '/csv/devises.csv' DELIMITER ';';
+

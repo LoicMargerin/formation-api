@@ -11,3 +11,5 @@ datasource:
     username: "enib"
     password: "enib"
 
+server:
+  port: 8090

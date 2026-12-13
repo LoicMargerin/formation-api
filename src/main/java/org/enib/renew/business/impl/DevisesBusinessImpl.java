@@ -8,6 +8,7 @@ import org.enib.renew.dto.DeviseDTO;
 import org.enib.renew.exceptions.BusinessException;
 import org.enib.renew.exceptions.DAOException;
 import org.enib.renew.utils.mappers.DTOToAbstractMapper;
+import org.enib.renew.utils.mappers.impl.DTOToAbstractMapperImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Service;
@@ -17,7 +18,7 @@ import java.util.List;
 @Service
 @Primary
 public class DevisesBusinessImpl implements IDevisesBusiness {
-    protected DTOToAbstractMapper mapper = DTOToAbstractMapper.INSTANCE;
+    protected DTOToAbstractMapper mapper = new DTOToAbstractMapperImpl();
 
     @Autowired
     protected IDevisesDAO devisesDAO;
