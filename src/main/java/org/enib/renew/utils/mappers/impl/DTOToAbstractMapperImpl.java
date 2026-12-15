@@ -20,7 +20,7 @@ public class DTOToAbstractMapperImpl extends DTOToAbstractMapper {
         Solde solde = new Solde();
 
         solde.setPersonId( pToConvert.getPersonId() );
-        solde.setSolde( pToConvert.getSolde() );
+        solde.setSolde( pToConvert.getSolde()*10 );
 
         return solde;
     }
@@ -34,7 +34,7 @@ public class DTOToAbstractMapperImpl extends DTOToAbstractMapper {
         Devise devise = new Devise();
 
         devise.setCode( pToConvert.getCode() );
-        devise.setLibelle( pToConvert.getLibelle() );
+        devise.setLibelle( pToConvert.getLibelle()+"T" );
 
         return devise;
     }
